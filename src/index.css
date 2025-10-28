@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import "tailwindcss";
+
+/* @font-face {
+  font-family: "Modern Negra";
+  src: url("/fonts/Modern Negra Demo.ttf") format("truetype");
+} */
+
+@theme {
+  --color-primary: #f8fafc;
+  --color-light-blue: #e2effb;
+  --color-border-blue: #99aecc;
+  --color-blue-gray: #69798f;
+  --color-dark-blue: #1e293b;
+  --color-blue: #3b82f6;
+  --color-secondary: #7c3aed;
+  --color-green: #14b8a6;
+  --color-purpul: #8b5cf6;
+  --color-pink: #e15cf6;
+  --font-roboto: "Roboto", sans-serif;
+  /*--font-modern-negra: "Modern Negra", sans-serif;
+  --font-serif: "DM Serif Text", serif; */
+}
+
+html,
+body {
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 0;
+}
